@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, My Love ❤️</title>
+    <meta name="description" content="A heartfelt proposal from my heart to yours">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Container -->
+    <div class="floating-hearts" id="hearts-container"></div>
+    
+    <!-- Stars Background -->
+    <div class="stars" id="stars-container"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+            <p class="intro-text">In the name of Allah, the Most Gracious, the Most Merciful</p>
+            <h1 class="hero-title">
+                <span class="greeting">To The One Who Has</span>
+                <span class="highlight typewriter" id="typewriter"></span>
+            </h1>
+            <p class="hero-subtitle">Scroll down to read what's in my heart...</p>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About My Love Section -->
+    <section class="about-love" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="arabic-accent">الحب</span>
+                <h2>Why I'm Writing This</h2>
+                <div class="divider">
+                    <span class="heart">❤️</span>
+                </div>
+            </div>
+            <div class="love-letter">
+                <p class="letter-opening">My Dearest,</p>
+                <p class="letter-content fade-in-up">
+                    From the moment I knew you, something in my heart told me that Allah had written something beautiful in our destiny. Every prayer I make, every dua I whisper, you have become a part of it.
+                </p>
+                <p class="letter-content fade-in-up">
+                    In Islam, we are taught that when a man loves a woman, he should approach her with respect, honor, and pure intentions. And that is exactly what I come to you with today — a heart full of sincere love and the intention to make you my life partner, Insha'Allah.
+                </p>
+                <p class="letter-content fade-in-up">
+                    You are not just someone I admire; you are someone I want to grow with in faith, in love, and in this beautiful journey called life.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Islamic Quotes Section -->
+    <section class="quotes-section" id="quotes">
+        <div class="container">
+            <div class="section-header light">
+                <span class="arabic-accent">آيات الحب</span>
+                <h2>What Allah Says About Love</h2>
+                <div class="divider light">
+                    <span class="heart">🤍</span>
+                </div>
+            </div>
+            <div class="quotes-carousel">
+                <div class="quote-card active" data-index="0">
+                    <div class="quote-icon">📖</div>
+                    <blockquote class="arabic-quote">
+                        وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+                    </blockquote>
+                    <p class="quote-translation">
+                        "And among His Signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts."
+                    </p>
+                    <cite>— Surah Ar-Rum (30:21)</cite>
+                </div>
+                <div class="quote-card" data-index="1">
+                    <div class="quote-icon">📖</div>
+                    <blockquote class="arabic-quote">
+                        هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ
+                    </blockquote>
+                    <p class="quote-translation">
+                        "They are a garment for you and you are a garment for them."
+                    </p>
+                    <cite>— Surah Al-Baqarah (2:187)</cite>
+                </div>
+                <div class="quote-card" data-index="2">
+                    <div class="quote-icon">🌙</div>
+                    <blockquote class="hadith-quote">
+                        "When a man marries, he has fulfilled half of his religion, so let him fear Allah regarding the remaining half."
+                    </blockquote>
+                    <cite>— Sahih (Al-Albani)</cite>
+                </div>
+                <div class="quote-card" data-index="3">
+                    <div class="quote-icon">💕</div>
+                    <blockquote class="hadith-quote">
+                        "The best of you are those who are best to their wives, and I am the best of you to my wives."
+                    </blockquote>
+                    <cite>— Prophet Muhammad ﷺ (Tirmidhi)</cite>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn prev" aria-label="Previous quote">❮</button>
+                <div class="carousel-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                </div>
+                <button class="carousel-btn next" aria-label="Next quote">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons Section -->
+    <section class="reasons-section" id="reasons">
+        <div class="container">
+            <div class="section-header">
+                <span class="arabic-accent">أسباب</span>
+                <h2>Why I Choose You</h2>
+                <div class="divider">
+                    <span class="heart">❤️</span>
+                </div>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card fade-in-up">
+                    <div class="reason-icon">🌸</div>
+                    <h3>Your Beautiful Soul</h3>
+                    <p>Your kindness and gentle heart remind me of the mercy Allah has placed in this world.</p>
+                </div>
+                <div class="reason-card fade-in-up">
+                    <div class="reason-icon">🤲</div>
+                    <h3>Your Faith</h3>
+                    <p>Your connection with Allah inspires me to become a better Muslim every day.</p>
+                </div>
+                <div class="reason-card fade-in-up">
+                    <div class="reason-icon">✨</div>
+                    <h3>Your Patience</h3>
+                    <p>Like the patience of Khadijah (RA), your strength gives me peace.</p>
+                </div>
+                <div class="reason-card fade-in-up">
+                    <div class="reason-icon">🌙</div>
+                    <h3>Your Light</h3>
+                    <p>You bring noor (light) into my life, making every moment feel blessed.</p>
+                </div>
+                <div class="reason-card fade-in-up">
+                    <div class="reason-icon">💎</div>
+                    <h3>Your Modesty</h3>
+                    <p>Your hayaa (modesty) is more precious than any jewel in this dunya.</p>
+                </div>
+                <div class="reason-card fade-in-up">
+                    <div class="reason-icon">🕌</div>
+                    <h3>Our Future Together</h3>
+                    <p>I dream of building a home filled with love, faith, and the remembrance of Allah with you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promises Section -->
+    <section class="promises-section" id="promises">
+        <div class="promises-overlay"></div>
+        <div class="container">
+            <div class="section-header light">
+                <span class="arabic-accent">وعود</span>
+                <h2>My Promises To You</h2>
+                <div class="divider light">
+                    <span class="heart">🤍</span>
+                </div>
+            </div>
+            <div class="promises-list">
+                <div class="promise-item fade-in-left">
+                    <div class="promise-number">01</div>
+                    <div class="promise-content">
+                        <h3>To Honor You</h3>
+                        <p>I promise to treat you with the respect and dignity that every Muslimah deserves, following the beautiful example of our Prophet ﷺ.</p>
+                    </div>
+                </div>
+                <div class="promise-item fade-in-right">
+                    <div class="promise-number">02</div>
+                    <div class="promise-content">
+                        <h3>To Protect Your Heart</h3>
+                        <p>I promise to be your shelter, your comfort, and your safe place in this temporary dunya.</p>
+                    </div>
+                </div>
+                <div class="promise-item fade-in-left">
+                    <div class="promise-number">03</div>
+                    <div class="promise-content">
+                        <h3>To Grow In Faith Together</h3>
+                        <p>I promise to pray beside you, fast with you, and walk this path to Jannah with you, Insha'Allah.</p>
+                    </div>
+                </div>
+                <div class="promise-item fade-in-right">
+                    <div class="promise-number">04</div>
+                    <div class="promise-content">
+                        <h3>To Love You For Allah's Sake</h3>
+                        <p>My love for you is not just of this world — I pray Allah reunites us in Jannah, forever.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proposal Section -->
+    <section class="proposal-section" id="proposal">
+        <div class="container">
+            <div class="proposal-content">
+                <div class="envelope-container" id="envelope">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body"></div>
+                        <div class="letter-inside">
+                            <div class="proposal-letter">
+                                <div class="bismillah-small">بِسْمِ اللهِ</div>
+                                <h2>Will You Complete My Deen?</h2>
+                                <p class="proposal-text">
+                                    With a pure heart and the best of intentions, I ask you...
+                                </p>
+                                <p class="proposal-main">
+                                    Will you allow me to approach your family and ask for your hand in marriage, with the blessings of Allah?
+                                </p>
+                                <p class="proposal-dua">
+                                    اللهم اجمع بيننا على خير
+                                </p>
+                                <p class="proposal-dua-translation">
+                                    "O Allah, bring us together in goodness"
+                                </p>
+                                <div class="response-buttons" id="response-buttons">
+                                    <button class="response-btn yes" id="yes-btn">
+                                        <span>Insha'Allah, Yes 💕</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="envelope-hint">Click the envelope to open</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Celebration Overlay (Hidden by default) -->
+    <div class="celebration-overlay" id="celebration">
+        <div class="celebration-content">
+            <h2>الحمد لله</h2>
+            <p class="celebration-text">Alhamdulillah! May Allah bless our journey together!</p>
+            <div class="celebration-hearts"></div>
+            <p class="celebration-verse">
+                "And He it is who has created from water a human being and made him a relative by lineage and marriage."
+                <br><cite>— Surah Al-Furqan (25:54)</cite>
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-message">Made with sincere love and prayers 🤍</p>
+            <p class="footer-dua">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ</p>
+            <p class="footer-translation">"Our Lord, grant us from among our wives and offspring comfort to our eyes"</p>
+            <cite>— Surah Al-Furqan (25:74)</cite>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
